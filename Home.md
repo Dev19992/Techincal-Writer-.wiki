@@ -25,3 +25,17 @@ Tourmaline: A diverse gemstone known for its wide range of colors, including pop
 |gemstone|precious|Semiprecious|
 ---|---|---
 |There are varuious types of gemstone available|The precious ones are yellow sapphire and bule sapphire |moonstone and garnet and perl are some of the non preciuos gemstone|
+
+## Contact us :
+
+17 FF sector 41 gurgaon
+
+contact no 9711706618
+
+[devanshpathania109@gmail.com](mailto:devanshpathania109@gmail.com)
+
+# Table of Content
+
+1.[precious gemstone](#precious-gemstone)
+
+2.[non precious](#nonprecious)
